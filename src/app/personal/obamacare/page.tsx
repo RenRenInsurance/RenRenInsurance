@@ -30,7 +30,7 @@ export default function ObamacarePage() {
             icon={Heart}
             eyebrow={t.productPages.common.categories.personal}
             title={t.obamacare.pageTitle}
-            image="/photos/obamacare-family.jpg"
+            image="/photos/obamacare-family-v2.jpg"
             imageAlt="Family at home"
           />
 

@@ -56,7 +56,7 @@ export default function AboutPage() {
           <PageHeader
             title={t.nav.about}
             subtitle={t.about.subtitle}
-            image="/photos/about-team.jpg"
+            image="/photos/about-team-v2.jpg"
             imageAlt="Team collaborating"
           />
 

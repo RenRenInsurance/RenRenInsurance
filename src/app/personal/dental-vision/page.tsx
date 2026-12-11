@@ -28,7 +28,7 @@ export default function DentalVisionPage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.dentalVision.question}
             subtitle={t.dentalVision.subtitle}
-            image="/photos/dental-checkup.jpg"
+            image="/photos/dental-checkup-v2.jpg"
             imageAlt="Dental checkup"
           />
 

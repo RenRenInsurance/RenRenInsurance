@@ -64,7 +64,7 @@ export default function TravelInsurancePage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.travel.pageTitle}
             subtitle={t.travel.subtitle}
-            image="/photos/travel-airport.jpg"
+            image="/photos/travel-airport-v2.jpg"
             imageAlt="Traveler waiting at the airport"
           />
 
