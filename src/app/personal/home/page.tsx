@@ -25,7 +25,7 @@ export default function HomeInsurancePage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.home.pageTitle}
             subtitle={t.home.subtitle}
-            image="/photos/home-exterior.jpg"
+            image="/photos/home-exterior-v2.jpg"
             imageAlt="Modern house exterior"
           />
 

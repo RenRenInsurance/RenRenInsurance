@@ -93,7 +93,7 @@ export function Hero() {
           >
             <div className="relative w-full max-w-md aspect-[4/3] rounded-lg overflow-hidden border border-neutral-900">
               <Image
-                src="/photos/hero-family.jpg"
+                src="/photos/hero-family-v2.jpg"
                 alt="Family outside their home"
                 fill
                 priority

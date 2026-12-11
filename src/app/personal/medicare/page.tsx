@@ -59,7 +59,7 @@ export default function MedicarePage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.medicare.pageTitle}
             subtitle={t.medicare.subtitle}
-            image="/photos/medicare-seniors.jpg"
+            image="/photos/medicare-seniors-v2.jpg"
             imageAlt="Senior couple walking together"
           />
 

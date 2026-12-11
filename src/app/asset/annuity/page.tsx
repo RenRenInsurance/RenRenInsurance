@@ -28,7 +28,7 @@ export default function AnnuityPage() {
             eyebrow={t.productPages.common.categories.asset}
             title={t.annuity.pageTitle}
             subtitle={t.annuity.subtitle}
-            image="/photos/annuity-retirement.jpg"
+            image="/photos/annuity-retirement-v2.jpg"
             imageAlt="Retired couple relaxing by the ocean"
           />
 

@@ -38,7 +38,7 @@ export default function LifeInsurancePage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.life.pageTitle}
             subtitle={t.life.subtitle}
-            image="/photos/life-family.jpg"
+            image="/photos/life-family-v2.jpg"
             imageAlt="Happy family at home"
           />
 

@@ -34,7 +34,7 @@ export default function PersonalHealthPage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.personalHealth.headline}
             subtitle={t.personalHealth.subtitle}
-            image="/photos/health-doctor.jpg"
+            image="/photos/health-doctor-v2.jpg"
             imageAlt="Doctor consulting with a patient"
           />
 

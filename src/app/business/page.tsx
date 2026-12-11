@@ -11,7 +11,7 @@ export default function BusinessPage() {
       category="commercial"
       title={t.nav.menu.commercialInsurance}
       subtitle={t.services.businessDesc}
-      image="/photos/business-office.jpg"
+      image="/photos/business-office-v2.jpg"
       imageAlt="Modern office building"
     />
   );

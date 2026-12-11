@@ -27,7 +27,7 @@ export default function AutoInsurancePage() {
             eyebrow={t.productPages.common.categories.personal}
             title={t.auto.pageTitle}
             subtitle={t.auto.subtitle}
-            image="/photos/auto-family-car.jpg"
+            image="/photos/auto-family-car-v2.jpg"
             imageAlt="Family in car"
           />
 

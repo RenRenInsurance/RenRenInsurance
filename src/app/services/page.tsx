@@ -11,7 +11,7 @@ export default function OtherServicesPage() {
       category="other"
       title={t.nav.menu.otherServices}
       subtitle={t.otherServices.subtitle}
-      image="/photos/services-help.jpg"
+      image="/photos/services-help-v2.jpg"
       imageAlt="Consultant helping a client"
     />
   );
