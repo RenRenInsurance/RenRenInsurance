@@ -4,7 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { PageHeader } from "@/components/PageHeader";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { Heart, CheckCircle2, Building2, Phone, ArrowUpRight } from "lucide-react";
+import { Heart, CheckCircle2, Building2, Phone, ArrowUpRight, ArrowRight } from "lucide-react";
 
 export default function PersonalHealthPage() {
   const { t } = useLanguage();
@@ -12,6 +12,11 @@ export default function PersonalHealthPage() {
   const products = [
     { title: t.personalHealth.govtSubsidized.title, desc: t.personalHealth.govtSubsidized.desc },
     { title: t.personalHealth.noGovtSubsidized.title, desc: t.personalHealth.noGovtSubsidized.desc },
+    {
+      title: t.personalHealth.mec.title,
+      desc: t.personalHealth.mec.desc,
+      href: "https://www.1enrollment.com/information/product.cfm?page=48139&id=1023595&st=CA",
+    },
     { title: t.personalHealth.adultDental.title, desc: t.personalHealth.adultDental.desc },
     { title: t.personalHealth.senior65.title, desc: t.personalHealth.senior65.desc },
     { title: t.personalHealth.adultVision.title, desc: t.personalHealth.adultVision.desc },
@@ -67,6 +72,17 @@ export default function PersonalHealthPage() {
                   <span className="font-mono text-xs text-neutral-400">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="font-display font-bold text-neutral-950 mt-2 mb-2">{product.title}</h3>
                   <p className="text-neutral-600 leading-relaxed text-sm">{product.desc}</p>
+                  {product.href && (
+                    <a
+                      href={product.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-neutral-950 hover:underline underline-offset-2 group"
+                    >
+                      {t.nav.getQuote}
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

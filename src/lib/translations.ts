@@ -204,6 +204,10 @@ export const translations = {
         title: "Health Insurance Without Government Subsidies",
         desc: "If you don't want the government to investigate immigration status or income situation too much, you can choose to purchase health insurance directly from insurance companies during the open enrollment period.",
       },
+      mec: {
+        title: "MEC Health Plans",
+        desc: "Minimum Essential Coverage (MEC) plans offer an affordable way to meet coverage requirements, ideal for individuals who don't need a full marketplace plan. Available year-round.",
+      },
       adultVision: {
         title: "Adult Vision Insurance",
         desc: "Adults 19 years and older need to purchase vision insurance separately from general health insurance. After the waiting period, you can enjoy benefits such as glasses and contact lenses. Enrollment is open year-round.",
@@ -485,9 +489,9 @@ export const translations = {
         desc: "Specifically designed for individuals traveling outside their country of residence, with up to $2 million in emergency medical coverage. Purchase online today, effective next day.",
         cta: "Learn more & get a quote",
       },
-      cruise: {
-        title: "Cruise Vacation Insurance",
-        desc: "Specifically designed for US residents, cruise vacation insurance provides comprehensive coverage for a worry-free cruise holiday, with emergency medical coverage up to $250,000.",
+      worldwide: {
+        title: "Worldwide Travel Insurance",
+        desc: "A flexible group protector plan for extended trips anywhere in the world, including cruises, with comprehensive emergency medical coverage. Purchase online today, effective next day.",
         cta: "Learn more & get a quote",
       },
     },
@@ -1107,6 +1111,10 @@ export const translations = {
         title: "無需政府補助的健康保險",
         desc: "如果不希望政府過多調查移民身份或收入情況，可以選擇在開放投保期間内向保險公司直接購買健康保險。",
       },
+      mec: {
+        title: "MEC 基本健康保障計劃",
+        desc: "MEC（Minimum Essential Coverage）計劃提供符合基本保障要求的平價健保方案，適合不需要完整市場計劃的民衆，全年開放投保。",
+      },
       adultVision: {
         title: "成人視力保險",
         desc: "19歲以上成人需要在一般健康保險外單獨購買視力健保，通過等待期后，可享配眼鏡，配隱形眼鏡等福利。全年都開放投保。",
@@ -1388,9 +1396,9 @@ export const translations = {
         desc: "專門針對個人到原居國以外旅行期間的突發意外提供保障，高達2百萬美元的緊急醫療保障。線上當天購買，隔天生效。",
         cta: "了解更多資訊，立即估價",
       },
-      cruise: {
-        title: "郵輪假期保險",
-        desc: "專門針對美國居民，郵輪假期保險為您提供全面的保障，盡享無憂無慮的郵輪假期，緊急醫療保障高達25萬美元。",
+      worldwide: {
+        title: "全球旅遊保險",
+        desc: "彈性的全球團體保障計劃，適合長期出國或郵輪假期等各類行程，提供全面的緊急醫療保障。線上當天購買，隔天生效。",
         cta: "了解更多資訊，立即估價",
       },
     },

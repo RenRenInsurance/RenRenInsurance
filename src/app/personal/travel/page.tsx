@@ -4,7 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { PageHeader } from "@/components/PageHeader";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { motion } from "framer-motion";
-import { Plane, Users, GraduationCap, Globe, Ship, ArrowRight, Phone, ArrowUpRight } from "lucide-react";
+import { Plane, Users, GraduationCap, Globe, Earth, ArrowRight, Phone, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
 export default function TravelInsurancePage() {
@@ -37,14 +37,14 @@ export default function TravelInsurancePage() {
       title: t.travel.international.title,
       desc: t.travel.international.desc,
       cta: t.travel.international.cta,
-      href: "https://www.travelinsure.com/products/worldmed-insurance/?pcode=100900",
+      href: "https://www.travelinsure.com/products/visit-usa-healthcare/?pcode=100900",
     },
     {
-      icon: Ship,
-      title: t.travel.cruise.title,
-      desc: t.travel.cruise.desc,
-      cta: t.travel.cruise.cta,
-      href: "/quote",
+      icon: Earth,
+      title: t.travel.worldwide.title,
+      desc: t.travel.worldwide.desc,
+      cta: t.travel.worldwide.cta,
+      href: "https://www.travelinsure.com/products/worldwide-group-protector/?pcode=100900",
     },
   ];
 
