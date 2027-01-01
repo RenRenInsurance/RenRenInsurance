@@ -77,7 +77,7 @@ export default function PersonalHealthPage() {
                       href={product.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-neutral-950 hover:underline underline-offset-2 group"
+                      className="inline-flex items-center gap-1.5 mt-4 border border-neutral-900 hover:bg-neutral-950 hover:text-white text-neutral-950 rounded-md px-5 py-2.5 text-sm font-semibold transition-colors group"
                     >
                       {t.nav.getQuote}
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
