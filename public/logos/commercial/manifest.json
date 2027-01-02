@@ -2,5 +2,10 @@
   { "name": "Bristol West Insurance Group", "file": "bristol-west.png" },
   { "name": "AmTrust", "file": "amtrust.jpg" },
   { "name": "Liberty Mutual Insurance", "file": "liberty-mutual.png" },
-  { "name": "The Hartford", "file": "the-hartford.jpg" }
+  { "name": "The Hartford", "file": "the-hartford.jpg" },
+  { "name": "Hiscox", "file": "hiscox.svg" },
+  { "name": "State Compensation Insurance Fund", "file": "state-compensation-insurance-fund.svg" },
+  { "name": "California FAIR Plan Property Insurance", "file": "california-fair-plan.svg" },
+  { "name": "Pie Insurance", "file": "pie-insurance.png" },
+  { "name": "Berkshire Hathaway GUARD Insurance Companies", "file": "berkshire-hathaway-guard.png" }
 ]

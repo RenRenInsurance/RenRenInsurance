@@ -9,5 +9,7 @@
   { "name": "Corebridge Financial", "file": "corebridge-financial.svg" },
   { "name": "Assurity Life Insurance Company", "file": "assurity.png" },
   { "name": "MassMutual", "file": "massmutual.svg" },
-  { "name": "American Partners Insurance Marketing", "file": "apim.png" }
+  { "name": "American Partners Insurance Marketing", "file": "apim.png" },
+  { "name": "New York Life", "file": "new-york-life.svg" },
+  { "name": "Transamerica", "file": "transamerica.svg" }
 ]
