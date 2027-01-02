@@ -1,7 +1,7 @@
 "use client";
 
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Globe, Menu, ChevronDown, ChevronRight, Phone, ArrowUpRight } from "lucide-react";
+import { Globe, Menu, X, ChevronDown, ChevronRight, Phone, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
@@ -11,7 +11,14 @@ export function Navbar() {
   const { language, setLanguage, t } = useLanguage();
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [hoveredCategory, setHoveredCategory] = useState<string | null>(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileCategory, setMobileCategory] = useState<string | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
+
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setMobileCategory(null);
+  };
 
   const toggleLanguage = () => {
     setLanguage(language === "en" ? "zh" : "en");
@@ -228,12 +235,123 @@ export function Navbar() {
 
           {/* Mobile Actions */}
           <div className="flex lg:hidden gap-2">
-             <button className="p-2 text-neutral-700">
-               <Menu className="w-5 h-5" />
+             <button
+               onClick={() => setMobileMenuOpen((open) => !open)}
+               className="p-2 text-neutral-700"
+               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+               aria-expanded={mobileMenuOpen}
+             >
+               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
              </button>
           </div>
         </div>
       </div>
+
+      {/* Mobile Menu Panel */}
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.2 }}
+            className="lg:hidden bg-stone-50 border-t border-neutral-900 overflow-hidden max-h-[calc(100vh-5rem)] overflow-y-auto"
+          >
+            <div className="px-6 py-4 space-y-1">
+              <Link
+                href="/"
+                onClick={closeMobileMenu}
+                className="block py-3 font-medium text-neutral-800 border-b border-neutral-200"
+              >
+                {t.nav.home}
+              </Link>
+
+              {categories.map((category) => {
+                const items = getCategoryItems(category.key);
+                const hasItems = items.length > 0;
+                const isOpen = mobileCategory === category.key;
+                return (
+                  <div key={category.key} className="border-b border-neutral-200">
+                    <button
+                      onClick={() => hasItems && setMobileCategory(isOpen ? null : category.key)}
+                      className={cn(
+                        "w-full flex items-center justify-between py-3 font-medium text-left",
+                        hasItems ? "text-neutral-800" : "text-neutral-400"
+                      )}
+                    >
+                      {category.label}
+                      {hasItems && (
+                        <ChevronDown className={cn("w-4 h-4 transition-transform", isOpen && "rotate-180")} />
+                      )}
+                    </button>
+                    <AnimatePresence>
+                      {isOpen && (
+                        <motion.div
+                          initial={{ opacity: 0, height: 0 }}
+                          animate={{ opacity: 1, height: "auto" }}
+                          exit={{ opacity: 0, height: 0 }}
+                          transition={{ duration: 0.15 }}
+                          className="overflow-hidden pl-4 pb-2"
+                        >
+                          {items.map((item: { label: string; href: string }) => (
+                            <Link
+                              key={item.href}
+                              href={item.href}
+                              onClick={closeMobileMenu}
+                              className="block py-2 text-sm text-neutral-600"
+                            >
+                              {item.label}
+                            </Link>
+                          ))}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                );
+              })}
+
+              <Link
+                href="/about"
+                onClick={closeMobileMenu}
+                className="block py-3 font-medium text-neutral-800 border-b border-neutral-200"
+              >
+                {t.nav.about}
+              </Link>
+              <Link
+                href="/appointment"
+                onClick={closeMobileMenu}
+                className="block py-3 font-medium text-neutral-800 border-b border-neutral-200"
+              >
+                {t.nav.appointment}
+              </Link>
+
+              <div className="flex items-center justify-between pt-4">
+                <a
+                  href={`tel:${t.homeContact.hotlineNumber.replace(/-/g, "")}`}
+                  className="flex items-center gap-2 text-neutral-600 font-mono text-sm"
+                >
+                  <Phone className="w-4 h-4" />
+                  {t.homeContact.hotlineNumber}
+                </a>
+                <button
+                  onClick={toggleLanguage}
+                  className="flex items-center gap-1.5 text-neutral-700 border border-neutral-300 rounded-md px-3 py-1.5 text-sm"
+                >
+                  <Globe className="w-3.5 h-3.5" />
+                  <span className="font-medium">{language === "en" ? "中文" : "EN"}</span>
+                </button>
+              </div>
+
+              <Link href="/quote" onClick={closeMobileMenu} className="block pt-4 pb-2">
+                <span className="flex items-center justify-center gap-1.5 bg-neutral-950 text-white rounded-md px-5 py-3 text-sm font-semibold">
+                  {t.nav.getQuote}
+                  <ArrowUpRight className="w-4 h-4" />
+                </span>
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </motion.nav>
   );
 }
