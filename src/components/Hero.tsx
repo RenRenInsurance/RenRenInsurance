@@ -9,9 +9,9 @@ export function Hero() {
   const { t, language } = useLanguage();
 
   const stats = [
-    { value: "1,000+", label: language === "zh" ? "服務家庭" : "Families Served" },
-    { value: "5+", label: language === "zh" ? "年經驗" : "Years of Service" },
-    { value: "50+", label: language === "zh" ? "合作保險公司" : "Carrier Partners" },
+    { value: "1,000+", label: language === "zh" ? "服务家庭" : "Families Served" },
+    { value: "5+", label: language === "zh" ? "年经验" : "Years of Service" },
+    { value: "50+", label: language === "zh" ? "合作保险公司" : "Carrier Partners" },
   ];
 
   return (

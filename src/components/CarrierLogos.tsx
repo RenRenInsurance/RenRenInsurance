@@ -20,7 +20,7 @@ export function CarrierLogos({
 }) {
   const { language } = useLanguage();
   const height = size === "sm" ? "h-8 md:h-9" : "h-9 md:h-10";
-  const quoteLabel = language === "zh" ? "立即報價" : "Get a Quote";
+  const quoteLabel = language === "zh" ? "立即报价" : "Get a Quote";
 
   return (
     <div className="flex flex-wrap items-start justify-center gap-x-10 gap-y-6">

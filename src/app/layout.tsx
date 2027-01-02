@@ -17,8 +17,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "人人保險 RenRen Insurance",
-  description: "從個人、家庭到企業，一站式保險保障 — RenRen Insurance",
+  title: "人人保险 RenRen Insurance",
+  description: "从个人、家庭到企业，一站式保险保障 — RenRen Insurance",
 };
 
 export default function RootLayout({

@@ -67,7 +67,7 @@ export default function MedicarePage() {
           <div className="border border-neutral-200 rounded-lg p-8 mb-12">
             <div className="flex flex-col md:flex-row gap-8 items-center">
               <div className="flex-shrink-0 w-20 h-20 border border-neutral-900 rounded-lg flex items-center justify-center">
-                <span className="font-mono text-neutral-950 text-lg font-bold">紅藍卡</span>
+                <span className="font-mono text-neutral-950 text-lg font-bold">红蓝卡</span>
               </div>
               <p className="text-lg text-neutral-600 leading-relaxed">{t.medicare.intro}</p>
             </div>

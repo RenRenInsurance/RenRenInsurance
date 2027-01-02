@@ -186,7 +186,7 @@ export function Navbar() {
                                    exit={{ opacity: 0 }}
                                    className="text-neutral-400 text-center py-8 font-mono text-sm uppercase tracking-wide"
                                 >
-                                   {language === 'zh' ? '請選擇一個類別' : 'Select a category'}
+                                   {language === 'zh' ? '请选择一个类别' : 'Select a category'}
                                 </motion.div>
                              )}
                           </AnimatePresence>

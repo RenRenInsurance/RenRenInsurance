@@ -14,32 +14,32 @@ export function TrustBar() {
 
   const groups = [
     {
-      label: language === "zh" ? "健康保險" : "Health",
+      label: language === "zh" ? "健康保险" : "Health",
       basePath: "/logos/health/",
       logos: healthLogos,
     },
     {
-      label: language === "zh" ? "人壽與退休保險" : "Life & Retirement",
+      label: language === "zh" ? "人寿与退休保险" : "Life & Retirement",
       basePath: "/logos/life/",
       logos: lifeLogos,
     },
     {
-      label: language === "zh" ? "聯邦醫療保險" : "Medicare",
+      label: language === "zh" ? "联邦医疗保险" : "Medicare",
       basePath: "/logos/medicare/",
       logos: medicareLogos,
     },
     {
-      label: language === "zh" ? "牙科與視力保險" : "Dental & Vision",
+      label: language === "zh" ? "牙科与视力保险" : "Dental & Vision",
       basePath: "/logos/dental/",
       logos: dentalLogos,
     },
     {
-      label: language === "zh" ? "商業保險" : "Commercial",
+      label: language === "zh" ? "商业保险" : "Commercial",
       basePath: "/logos/commercial/",
       logos: commercialLogos,
     },
     {
-      label: language === "zh" ? "汽車與房屋保險" : "Auto & Home",
+      label: language === "zh" ? "汽车与房屋保险" : "Auto & Home",
       basePath: "/logos/auto/",
       logos: autoLogos,
     },
