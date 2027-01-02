@@ -7,6 +7,10 @@ import { motion } from "framer-motion";
 import { Phone, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { getProductMeta } from "@/lib/productCatalog";
+import { CarrierLogos } from "@/components/CarrierLogos";
+import commercialLogos from "../../public/logos/commercial/manifest.json";
+
+const CARRIER_LOGO_SLUGS = new Set(["commercial-auto", "commercial-property"]);
 
 interface ProductItem {
   title: string;
@@ -81,6 +85,18 @@ export function ProductDetailPage({ slug }: { slug: string }) {
               <p className="text-neutral-200 leading-relaxed">{item.whoFor}</p>
             </div>
           </div>
+
+          {/* Carrier Partners */}
+          {CARRIER_LOGO_SLUGS.has(slug) && (
+            <div className="mb-12">
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-neutral-950 mb-6 text-center">
+                {t.productPages.common.carrierPartnersTitle}
+              </h2>
+              <div className="border border-neutral-200 rounded-lg p-8">
+                <CarrierLogos basePath="/logos/commercial/" logos={commercialLogos} />
+              </div>
+            </div>
+          )}
 
           {/* CTA */}
           <div className="border border-neutral-900 rounded-lg p-10 md:p-12 text-center">

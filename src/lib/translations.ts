@@ -518,6 +518,7 @@ export const translations = {
         ctaDesc: "Talk to one of our bilingual licensed agents for a free, no-obligation quote.",
         ctaButton: "Get a Free Quote",
         callButton: "Call Us",
+        carrierPartnersTitle: "Our Carrier Partners",
         categories: {
           commercial: "Commercial Insurance",
           asset: "Life Insurance & Retirement",
@@ -1425,6 +1426,7 @@ export const translations = {
         ctaDesc: "與我們的雙語執照經紀人聯繫,免費獲取報價,無任何義務。",
         ctaButton: "免費獲取報價",
         callButton: "立即致電",
+        carrierPartnersTitle: "合作保險公司",
         categories: {
           commercial: "商業保險",
           asset: "人壽保險及退休計劃",
