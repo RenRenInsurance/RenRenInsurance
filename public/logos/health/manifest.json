@@ -10,5 +10,7 @@
   { "name": "UnitedHealthcare", "file": "united-healthcare.svg" },
   { "name": "Western Health Advantage", "file": "western-health-advantage.jpg" },
   { "name": "Valley Health Plan", "file": "vhp.jpg" },
-  { "name": "Covered California Certified Insurance Agent", "file": "covered-california-certified.jpg" }
+  { "name": "Covered California Certified Insurance Agent", "file": "covered-california-certified.jpg" },
+  { "name": "Delta Dental", "file": "delta-dental.svg" },
+  { "name": "Ameritas", "file": "ameritas.png" }
 ]
