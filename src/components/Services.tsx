@@ -17,11 +17,11 @@ export function Services() {
       icon: Heart,
     },
     {
-      id: "auto",
-      title: t.services.autoHomeTitle,
-      desc: t.services.autoHomeDesc,
-      href: "/personal/auto",
-      icon: Car,
+      id: "travel",
+      title: t.services.travelTitle,
+      desc: t.services.travelDesc,
+      href: "/personal/travel",
+      icon: Plane,
     },
     {
       id: "group",
@@ -45,11 +45,11 @@ export function Services() {
       icon: Building2,
     },
     {
-      id: "travel",
-      title: t.services.travelTitle,
-      desc: t.services.travelDesc,
-      href: "/personal/travel",
-      icon: Plane,
+      id: "auto",
+      title: t.services.autoHomeTitle,
+      desc: t.services.autoHomeDesc,
+      href: "/personal/auto",
+      icon: Car,
     },
   ];
 
